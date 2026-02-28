@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_beranda"
+        android:icon="@android:drawable/ic_menu_today"
+        android:title="Beranda" />
+    <item
+        android:id="@+id/nav_hafalan"
+        android:icon="@android:drawable/ic_menu_edit"
+        android:title="Hafalan" />
+    <item
+        android:id="@+id/nav_qr"
+        android:icon="@android:drawable/ic_menu_camera"
+        android:title="QR" />
+    <item
+        android:id="@+id/nav_portofolio"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="Portofolio" />
+    <item
+        android:id="@+id/nav_profil"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="Profil" />
+</menu>
